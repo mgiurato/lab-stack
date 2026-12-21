@@ -38,11 +38,12 @@ confirms the clone-and-configure path in the README still works.
 
 ## Host-side checklist
 
-Not verifiable from inside the container:
+Not verifiable from inside the container; the first two are confirmed on pve-01 with
+`pct config 104`:
 
-- The LXC is genuinely unprivileged.
-- The router does not forward any port to `LAB_HOST`. Nothing here, cotta included, is
-  meant to be internet-reachable.
-- Resource limits are set, so a runaway workload cannot starve the node. This matters
-  more here than for the other stacks: an experiment allocating without bound is a
-  normal Tuesday, not an incident.
+- [x] The LXC is genuinely unprivileged (`unprivileged: 1`).
+- [x] Resource limits are set, so a runaway workload cannot starve the node: 2 cores,
+  8 GiB, 1 GiB swap, as above. This matters more here than for the other stacks: an
+  experiment allocating without bound is a normal Tuesday, not an incident.
+- [ ] The router does not forward any port to `LAB_HOST`. Nothing here, cotta included, is
+  meant to be internet-reachable. Only the router's own settings show this.
