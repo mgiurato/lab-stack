@@ -23,7 +23,7 @@ runbooks:
 | `documentation-stack` | `home.lan` and `docs.lan` | CT 107 |
 | `media-stack` | Jellyfin and the *arr apps | CT 101 |
 | `lab-stack` | This one: disposable experiments | CT 104 |
-| `health-stack` | Personal health apps: CookTrace, NutriTrace, LiftTrace | CT 105 |
+| `health-stack` | Personal health apps: CookTrace, NutriTrace, LiftTrace, OpenGym | CT 105 |
 | `proxmox-hosts` | Runbooks for the Proxmox nodes pve-01 and pve-02 | Docs only, served from CT 103 |
 
 **CT 104 has a second tenant: cotta**, a homebrewing app from its own repository
